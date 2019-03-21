@@ -1,3 +1,17 @@
+# 2019-03-21
+
+## Vad har jag gjort idag?
+* Skrivit på min projektplan.
+* Skapat grundläggande filer och mappar.
+
+## Vilka problem hade jag?
+* -
+
+## Vad ska jag göra nästa gång?
+* Skriva klart projektplan.
+* Lägga till olika diagram.
+* Börja med inloggning.
+
 ***
 
 # YYYY-MM-DD
