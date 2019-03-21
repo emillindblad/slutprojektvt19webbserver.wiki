@@ -3,14 +3,17 @@
 ## Vad har jag gjort idag?
 * Skrivit på min projektplan.
 * Skapat grundläggande filer och mappar.
+* Implementerat loginsystem.
+* Stylat login sidan.
 
 ## Vilka problem hade jag?
-* -
+* Problem med session när man skriver in fel uppgifter.
+* Css är jobbigt.
 
 ## Vad ska jag göra nästa gång?
 * Skriva klart projektplan.
 * Lägga till olika diagram.
-* Börja med inloggning.
+* Börja med huvudfunktioner.
 
 ***
 
