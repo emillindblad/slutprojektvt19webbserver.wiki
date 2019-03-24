@@ -1,3 +1,17 @@
+# 2019-03-22
+
+## Vad har jag gjort idag?
+* Fixat felmeddelande om man skrivit fel användarnamn/lösen.
+* Lagt till secured routes.
+
+## Vilka problem hade jag?
+* Visste inte hur man skickade över olika funktioner till slim
+detta löstes med "helpers".
+
+## Vad ska jag göra nästa gång?
+* Designa dashboraden.
+* Börja implementera nyhetsfunktionen.
+
 # 2019-03-21
 
 ## Vad har jag gjort idag?
