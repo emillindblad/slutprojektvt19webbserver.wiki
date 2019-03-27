@@ -1,3 +1,14 @@
+# 2019-03-25
+
+## Vad har jag gjort idag?
+* Lagt in logout knapp och navigering på dashboard.
+
+## Vilka problem hade jag?
+* Försökte göra lite fancy css transitions men det sket sig.
+
+## Vad ska jag göra nästa gång?
+* Börja implementera olika funktioner.
+
 # 2019-03-22
 
 ## Vad har jag gjort idag?
