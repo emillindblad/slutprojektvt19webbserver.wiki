@@ -1,3 +1,17 @@
+# 2019-03-28
+
+## Vad har jag gjort idag?
+* Fixat så att sidebaren är statisk när man navigerar sidan. Endast det som behöver ändras uppdateras.
+* Börjat med nyheter och ändra lösenord.
+
+## Vilka problem hade jag?
+* Hur jag skulle strukturea om koden när jag implementerat den statiska sidebaren.
+
+## Vad ska jag göra nästa gång?
+* Göra klart lösenords redigeraren.
+* Stylea nyhetsflödet.
+* Implementera funktioner för att skapa och redigera nyheter.
+
 # 2019-03-25
 
 ## Vad har jag gjort idag?
