@@ -1,6 +1,20 @@
 # 2019-03-28
 
 ## Vad har jag gjort idag?
+* Styleat om knappar och textfält.
+* Fixat så att man kan ändra lösenordet.
+
+## Vilka problem hade jag?
+* Tror jag har något problem med rerun som gör att serven inte startas om med rätt version av filen när jag gjort
+redigeringar. Löste sig genom att starta om manuellt. Känns dock inte som detta inte var orsaken till problemet.
+
+## Vad ska jag göra nästa gång?
+* Stylea nyhetsflödet.
+* Implementera funktioner för att skapa och redigera nyheter.
+
+# 2019-03-28
+
+## Vad har jag gjort idag?
 * Fixat så att sidebaren är statisk när man navigerar sidan. Endast det som behöver ändras uppdateras.
 * Börjat med nyheter och ändra lösenord.
 
