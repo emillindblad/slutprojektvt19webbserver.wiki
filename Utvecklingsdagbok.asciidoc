@@ -1,3 +1,19 @@
+# 2019-04-04
+
+## Vad har jag gjort idag?
+* Lite basic styling på nyhetsflödet.
+* Implementerat funktion att göra nya inlägg.
+* Löste problemet med rerun.
+* Börjat kolla på en ORM.
+
+## Vilka problem hade jag?
+* Samma problem med rerun som tidigare, problemet var att servern inte startade om
+när man gjorde redigeringar i database.rb. fixades genom att rerun kollar efter *.rb.
+
+## Vad ska jag göra nästa gång?
+* Implementera en ORM.
+* Fortsätta med nyheter, bilder och verifiering.
+
 # 2019-03-28
 
 ## Vad har jag gjort idag?
