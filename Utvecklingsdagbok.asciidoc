@@ -1,3 +1,17 @@
+# 2019-04-07
+
+## Vad har jag gjort idag?
+* Börjat implementera sequel, bytt ut nästan alla mina gamla sqlite queries.
+
+## Vilka problem hade jag?
+* Behöver lära mig sequel syntax.
+* Har ett problem där databasen inte uppdateras.
+
+## Vad ska jag göra nästa gång?
+* Felsöka problemet med uppdatering av databas.
+* Helt implementera sequel.
+* Fortsätta med nyhetssidan och formuläret.
+
 # 2019-04-04
 
 ## Vad har jag gjort idag?
