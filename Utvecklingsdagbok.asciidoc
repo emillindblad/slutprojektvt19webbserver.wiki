@@ -1,7 +1,8 @@
 # 2019-04-11
 
 ## Vad har jag gjort idag?
-* Felsökt sequel och felmeddelande.
+* Fixat så att man kan ändra lösenordet.
+* Felsökt sequel och felmeddelanden.
 
 ## Vilka problem hade jag?
 * Får inte min sequel att funka när jag ska skapa nya inlägg.
