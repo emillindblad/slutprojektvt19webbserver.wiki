@@ -1,3 +1,14 @@
+# 2019-04-11
+
+## Vad har jag gjort idag?
+* Felsökt sequel och felmeddelande.
+
+## Vilka problem hade jag?
+* Får inte min sequel att funka när jag ska skapa nya inlägg.
+
+## Vad ska jag göra nästa gång?
+* Lösa problemet med sequel.
+
 # 2019-04-07
 
 ## Vad har jag gjort idag?
