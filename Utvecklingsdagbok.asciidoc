@@ -1,3 +1,18 @@
+# 2019-04-12 - 2019-04-15
+
+## Vad har jag gjort idag?
+* Fixat bugg med sequel och felmeddelande på loginsidan.
+* Styleat nyhetssidan.
+* Implementerat funktion för att ta bort inlägg.
+
+## Vilka problem hade jag?
+-
+
+## Vad ska jag göra nästa gång?
+* Göra klart nyhetssidan genom att implementera funktion 
+för att redigera inlägg samt att kunna ha med bilder.
+* Börja med personal sidan.
+
 # 2019-04-11
 
 ## Vad har jag gjort idag?
