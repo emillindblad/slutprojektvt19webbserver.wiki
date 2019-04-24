@@ -1,3 +1,24 @@
+# 2019-04-24
+
+## Vad har jag gjort idag?
+### Började med att lägga till en personalsida. 
+Detta var väldigt enkelt då det följer
+samma principer som nyhetssidan. Så det var bara att kopiera över den kod jag redan skrivit och
+ändra lite variabler. 
+### La till en titel text för varje delsida. 
+### Fixade så att inlägg kan redigeras.
+Detta kan sedan kopieras över till personaldelen.
+
+## Vilka problem hade jag?
+### Glömde byta variabelnamn eller route. 
+När jag kopierade koden så hade jag glömt att byta variabelnamn på vissa 
+ställen och även glömt byta routes.
+
+## Vad ska jag göra nästa gång?
+* Göra så att man kan ta bort och redigera personal.
+* Kanske fixa med bilder.
+* Börja kolla på hur jag ska rendera allt för att kunna implementera det till min andra webbsida.
+
 # 2019-04-12 - 2019-04-15
 
 ## Vad har jag gjort idag?
