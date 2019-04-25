@@ -1,3 +1,17 @@
+# 2019-04-25
+
+## Vad har jag gjort idag?
+### Fixat med personalsidan
+Man kan nu redigera och ta bort personal. Detta sker på samma sätt som med nyheterna.
+
+## Vilka problem hade jag?
+### Missat variabler
+Återigen hade jag missat att ändra variabler på vissa ställen.
+
+## Vad ska jag göra nästa gång?
+* Börja kolla på hur jag ska rendera min statiska html.
+* Börja jobba med bilder och verifiering av olika inputs.
+
 # 2019-04-24
 
 ## Vad har jag gjort idag?
