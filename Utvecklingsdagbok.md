@@ -1,3 +1,23 @@
+# 2019-05-02
+
+## Vad har jag gjort idag?
+### Bilder
+Man kan nu ladda upp bilder till nya nyhetsinlägg. Dessa ligger i en egen tabell i databasen, som sedan
+länkas med inner join.
+
+## Vilka problem hade jag?
+### Inner join med sequel
+Hade först problem med hur jag skulle göra min inner join och sedan hur jag skulle skriva detta i sequel
+
+### Kontrollera filnamn
+Vill kontrollera filmnamnen med regex med hittade inte hur jag skulle göra detta.
+
+## Vad ska jag göra nästa gång?
+* Små grejer som er och sekvensdiagram.
+* Se över om det är något mer som ska göras innan inlämning
+* Börja kolla på extra funktioner som rendering
+* Jobba mer med att få upp på heroku.
+
 # 2019-04-25
 
 ## Vad har jag gjort idag?
