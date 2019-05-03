@@ -1,3 +1,18 @@
+# 2019-05-03
+
+## Vad har jag gjort idag?
+### Validering
+* Implementerat validering av text input. Kollar så att man åtminstone skriver ett tecken. Behöver utvecklas vidare. (Se issues)
+* Börjat implementera validering av lösenordsbyte. Har en bugg i detta (Se issues)
+
+## Vilka problem hade jag?
+### Validering
+Bugg som visar ett felmeddelande trots att man byter sitt lösenord korrekt
+
+## Vad ska jag göra nästa gång?
+* Få feedback och komplettera.
+* Påbörja vidareutveckling.
+
 # 2019-05-02
 
 ## Vad har jag gjort idag?
